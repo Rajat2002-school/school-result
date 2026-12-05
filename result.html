@@ -8,34 +8,28 @@
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
   body{background:#eef2f7;color:#1f2937;min-height:100vh}
-  /* TOPBAR */
   .topbar{background:#071e3f;color:#fbbf24;padding:9px 10px;text-align:center;font-size:12px;letter-spacing:1.2px;font-weight:600;text-transform:uppercase}
-  /* HEADER */
   header{background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(0,0,0,.06);position:sticky;top:0;z-index:10}
   .header-in{max-width:920px;margin:auto;display:flex;align-items:center;gap:15px;padding:13px 16px}
   .logo{width:64px;height:64px;background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;border:3px solid #f59e0b;flex-shrink:0;box-shadow:0 8px 20px rgba(11,42,91,.25)}
-  .school-name{font-family:'Playfair Display',serif;font-size:23px;font-weight:800;color:#0b2a5b;line-height:1.05;letter-spacing:.2px}
+  .school-name{font-family:'Playfair Display',serif;font-size:23px;font-weight:800;color:#0b2a5b;line-height:1.05}
   .school-name span{color:#d97706;font-size:14px;font-weight:700;font-family:'Poppins',sans-serif;letter-spacing:1px}
   .sub{font-size:12px;color:#6b7280;margin-top:3px}
-  /* HERO */
   .hero{background:linear-gradient(135deg,#071e3f 0%,#0b2a5b 45%,#1d4ed8 100%);color:#fff;padding:36px 15px 70px;text-align:center;position:relative;overflow:hidden}
-  .hero:before{content:"";position:absolute;width:320px;height:320px;background:rgba(245,158,11,.18);border-radius:50%;top:-120px;right:-80px;filter:blur(10px)}
-  .hero:after{content:"";position:absolute;width:220px;height:220px;background:rgba(255,255,255,.08);border-radius:50%;bottom:-80px;left:-60px}
-  .hero h1{font-size:32px;font-weight:800;position:relative;z-index:1;letter-spacing:-.5px}
+  .hero h1{font-size:32px;font-weight:800;position:relative;z-index:1}
   .hero p{opacity:.85;margin-top:8px;font-size:14px;position:relative;z-index:1}
-  .badge{display:inline-block;background:#f59e0b;color:#111;padding:7px 18px;border-radius:100px;font-size:12px;font-weight:800;margin-top:16px;position:relative;z-index:1;box-shadow:0 8px 20px rgba(245,158,11,.4);letter-spacing:.5px}
-  /* CARD */
+  .badge{display:inline-block;background:#f59e0b;color:#111;padding:7px 18px;border-radius:100px;font-size:12px;font-weight:800;margin-top:16px;position:relative;z-index:1;box-shadow:0 8px 20px rgba(245,158,11,.4)}
   .container{max-width:720px;margin:-38px auto 20px;padding:0 15px;position:relative;z-index:2}
   .card{background:#fff;border-radius:22px;box-shadow:0 20px 50px rgba(11,42,91,.14);padding:28px;border:1px solid #eef2f7}
   .card h2{text-align:center;font-size:22px;color:#0b2a5b}
   .card p.desc{text-align:center;color:#6b7280;font-size:13px;margin:6px 0 20px;line-height:1.5}
   label{font-size:13px;font-weight:600;display:block;margin-top:16px;color:#374151}
-  input,select{width:100%;padding:14px 14px;margin-top:7px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:15px;outline:none;background:#f9fafb;transition:.2s}
+  input,select{width:100%;padding:14px;margin-top:7px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:15px;outline:none;background:#f9fafb}
   input:focus,select:focus{border-color:#2563eb;background:#fff;box-shadow:0 0 0 4px rgba(37,99,235,.12)}
   .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .btn{width:100%;padding:15px;margin-top:22px;background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(11,42,91,.25);transition:.2s}
-  .btn:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(11,42,91,.3)}
+  .btn{width:100%;padding:15px;margin-top:22px;background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(11,42,91,.25)}
   .note{text-align:center;font-size:12px;color:#9ca3af;margin-top:13px}
+
   /* RESULT */
   #result{display:none;margin-top:22px}
   .result-head{background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;padding:18px;border-radius:14px 14px 0 0;text-align:center}
@@ -48,6 +42,25 @@
   th,td{padding:13px 12px;border-bottom:1px solid #eef2f7;text-align:left;font-size:14px}
   th{background:#f1f5f9;color:#0b2a5b}
   td:last-child{text-align:right;font-weight:700;color:#0b2a5b}
+
+  /* === NEW BEAUTIFUL GRAPH SECTION === */
+  .graph-box{background:linear-gradient(180deg,#f8fafc,#fff);border:1px solid #e5e7eb;border-radius:16px;padding:18px;margin-top:18px}
+  .graph-box h4{text-align:center;color:#0b2a5b;font-size:16px;margin-bottom:4px}
+  .graph-box p.sub-t{text-align:center;color:#6b7280;font-size:12px;margin-bottom:16px}
+  .bar-row{margin-bottom:13px}
+  .bar-top{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:5px}
+  .bar-top span:first-child{color:#334155}
+  .bar-top span:last-child{color:#0b2a5b}
+  .bar-bg{background:#e5e7eb;height:11px;border-radius:100px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:100px;transition:width 1s ease}
+  .ring-wrap{display:flex;align-items:center;gap:16px;justify-content:center;margin-top:18px;background:#fff;border:1px solid #eef2f7;border-radius:14px;padding:14px}
+  .ring{width:86px;height:86px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative}
+  .ring-inner{width:66px;height:66px;background:#fff;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+  .ring-inner b{font-size:16px;color:#0b2a5b;line-height:1}
+  .ring-inner small{font-size:10px;color:#6b7280}
+  .ring-text{font-size:13px;color:#475569;line-height:1.5}
+  .ring-text b{color:#0b2a5b}
+
   .summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px}
   .sum{background:#f8fafc;border:1px solid #e5e7eb;border-radius:12px;padding:13px;text-align:center}
   .sum small{color:#6b7280;font-size:12px}
@@ -58,68 +71,27 @@
   .print-btn{width:100%;padding:13px;margin-top:14px;background:#fff;border:1.5px solid #0b2a5b;color:#0b2a5b;border-radius:12px;font-weight:700;cursor:pointer}
   .error{background:#fee2e2;color:#991b1b;padding:16px;border-radius:12px;text-align:center}
   footer{text-align:center;padding:22px 10px;color:#6b7280;font-size:12px;line-height:1.6}
-  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.card{padding:22px 18px}}
+  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.card{padding:22px 18px}.ring-wrap{flex-direction:column;text-align:center}}
   @media print{body{background:#fff}header,.hero,.card>.search-box,footer,.print-btn{display:none!important}.container{margin:0;max-width:100%}.card{box-shadow:none;border:none}}
 </style>
 </head>
 <body>
 
 <div class="topbar">Singham Memorial Sr.Sec. School Umra, Hansi • Session 2026-27 • Official Result Portal</div>
+<header><div class="header-in"><div class="logo">SM</div><div><div class="school-name">SINGHAM MEMORIAL SR.SEC. SCHOOL <br><span>HANSI, HARYANA</span></div><div class="sub">Learn • Grow • Achieve | Excellence in Education</div></div></div></header>
 
-<header>
-  <div class="header-in">
-    <div class="logo">SM</div>
-    <div>
-      <div class="school-name">SINGHAM MEMORIAL SR.SEC. SCHOOL <br><span>HANSI, HARYANA</span></div>
-      <div class="sub">Learn • Grow • Achieve | Excellence in Education</div>
-    </div>
-  </div>
-</header>
+<div class="hero"><h1>Online Result Portal</h1><p>Enter the details below to see your result.</p><div class="badge">✦ RESULT 2026-27 LIVE ✦</div></div>
 
-<div class="hero">
-  <h1>Online Result Portal</h1>
-  <p>Enter the details below to see your result.</p>
-  <div class="badge">✦ RESULT 2026-27 LIVE ✦</div>
-</div>
-
-<div class="container">
-  <div class="card">
-    <div class="search-box">
-      <h2>🔍 Result Search</h2>
-      <p class="desc">Write your class, roll number and name exactly as per the admit card.</p>
-
-      <label>Select Class *</label>
-      <select id="classInput">
-        <option value="">-- Class Select --</option>
-        <option>1st</option><option>2nd</option><option>3rd</option><option>4th</option><option>5th</option>
-        <option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option>
-        <option>11th</option><option>12th</option>
-      </select>
-
-      <div class="row">
-        <div>
-          <label>Roll No. *</label>
-          <input type="text" id="rollInput" placeholder="Ex: 12">
-        </div>
-        <div>
-          <label>Student Name *</label>
-          <input type="text" id="nameInput" placeholder="Ex: Aarav">
-        </div>
-      </div>
-
-      <button class="btn" onclick="checkResult()">View Result →</button>
-      <p class="note">⚠️ The result will be displayed only if all three details are correct.</p>
-    </div>
-
-    <div id="result"></div>
-  </div>
-  <footer>© 2026-27 Singham Memorial Sr.Sec. School Umra, Hansi. All Rights Reserved.<br>For any issue, contact School Office.</footer>
-</div>
+<div class="container"><div class="card"><div class="search-box">
+<h2>🔍 Result Search</h2><p class="desc">Write your class, roll number and name exactly as per the admit card.</p>
+<label>Select Class *</label>
+<select id="classInput"><option value="">-- Class Select --</option><option>1st</option><option>2nd</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option><option>11th</option><option>12th</option></select>
+<div class="row"><div><label>Roll No. *</label><input type="text" id="rollInput" placeholder="Ex: 12"></div><div><label>Student Name *</label><input type="text" id="nameInput" placeholder="Ex: Aarav"></div></div>
+<button class="btn" onclick="checkResult()">View Result →</button><p class="note">⚠️ The result will be displayed only if all three details are correct.</p>
+</div><div id="result"></div></div><footer>© 2026-27 Singham Memorial Sr.Sec. School Umra, Hansi. All Rights Reserved.<br>For any issue, contact School Office.</footer></div>
 
 <script>
-// 👇 YAHAN APNI GOOGLE SHEET KA CSV LINK DALO
 const SHEET_LINK = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRv25id1Kf-BvBJWwQ-GN_LxcVf47dXKqO_o9Kbo5agcFYfxhe7aQTri1gzB8KqPIzTBREoq4rdLmua/pub?gid=0&single=true&output=csv";
-
 async function checkResult(){
   let cls = document.getElementById('classInput').value.trim().toLowerCase();
   let roll = document.getElementById('rollInput').value.trim().toLowerCase();
@@ -131,7 +103,6 @@ async function checkResult(){
   try{
     let res = await fetch(SHEET_LINK);
     let text = await res.text();
-    // CSV ko sahi se todna (comma wale naam ke liye)
     let rows = text.split("\n").map(r => r.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(c => c.trim().replace(/^"|"$/g,"")));
     let header = rows[0];
     let found = null;
@@ -147,19 +118,34 @@ async function checkResult(){
     <div class="student-info"><div><small>STUDENT NAME</small><b>${found[1]}</b></div><div><small>ROLL NO.</small><b>${found[0]}</b></div><div><small>CLASS</small><b>${found[2]}</b></div></div>
     <table><tr><th>Subject</th><th style="text-align:right">Marks Obtained</th></tr>`;
     let total=0, count=0, fail=false;
+    let subjects=[];
     for(let j=3;j<header.length;j++){
       if(!header[j]) continue;
       let m = parseFloat(found[j]) || 0;
-      // Agar column ka naam Total / Percentage hai to skip karo
       if(header[j].toLowerCase().includes("total") || header[j].toLowerCase().includes("percent")) continue;
       total+=m; count++;
       if(m < 33) fail=true;
+      subjects.push({name:header[j], marks:m});
       html += `<tr><td>${header[j]}</td><td>${found[j]}</td></tr>`;
     }
     let max = count*100;
     let perc = count ? (total/max*100).toFixed(2) : 0;
     let grade = perc>=90?"A+":perc>=80?"A":perc>=70?"B+":perc>=60?"B":perc>=50?"C":perc>=33?"D":"F";
-    html += `</table>
+
+    // === GRAPH BANANA ===
+    let colors = ["#2563eb","#f59e0b","#10b981","#8b5cf6","#ec4899","#06b6d4","#f97316","#14b8a6"];
+    let graphHtml = `<div class="graph-box"><h4>📊 Subject Performance Graph</h4><p class="sub-t">Har subject me kitne marks aaye - Graph me dekho</p>`;
+    subjects.forEach((s,idx)=>{
+      let color = s.marks < 33 ? "#ef4444" : colors[idx % colors.length];
+      let width = Math.min(s.marks,100);
+      graphHtml += `<div class="bar-row"><div class="bar-top"><span>${s.name}</span><span>${s.marks} / 100</span></div><div class="bar-bg"><div class="bar-fill" style="width:${width}%;background:${color}"></div></div></div>`;
+    });
+    // Circular Ring
+    let ringColor = perc >= 60 ? "#10b981" : perc >= 33 ? "#f59e0b" : "#ef4444";
+    let ringMsg = perc >= 90 ? "Excellent! Topper Performance 🌟" : perc >= 70 ? "Very Good! Keep it up 👍" : perc >= 50 ? "Good! Thodi mehnat aur karo 💪" : "Mehnat ki jarurat hai, haar mat mano ❤️";
+    graphHtml += `<div class="ring-wrap"><div class="ring" style="background: conic-gradient(${ringColor} ${perc}%, #e5e7eb ${perc}%);"><div class="ring-inner"><b>${perc}%</b><small>Overall</small></div></div><div class="ring-text"><b>Overall Performance</b><br>${ringMsg}<br><span style="font-size:12px;color:#94a3b8">Total: ${total} / ${max} • Grade: ${grade}</span></div></div></div>`;
+
+    html += `</table>` + graphHtml + `
     <div class="summary">
       <div class="sum"><small>Total Marks</small><b>${total} / ${max}</b></div>
       <div class="sum"><small>Percentage</small><b>${perc}%</b></div>
