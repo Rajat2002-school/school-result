@@ -20,23 +20,34 @@
   .hero p{opacity:.85;margin-top:8px;font-size:14px}
   .badge{display:inline-block;background:#f59e0b;color:#111;padding:7px 18px;border-radius:100px;font-size:12px;font-weight:800;margin-top:16px;box-shadow:0 8px 20px rgba(245,158,11,.4)}
   .container{max-width:720px;margin:-38px auto 20px;padding:0 15px;position:relative;z-index:2}
-  .card{background:#fff;border-radius:22px;box-shadow:0 20px 50px rgba(11,42,91,.14);padding:28px;border:1px solid #eef2f7}
-  .card h2{text-align:center;font-size:22px;color:#0b2a5b}
-  .card p.desc{text-align:center;color:#6b7280;font-size:13px;margin:6px 0 20px;line-height:1.5}
-  label{font-size:13px;font-weight:600;display:block;margin-top:16px;color:#374151}
-  input,select{width:100%;padding:14px;margin-top:7px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:15px;outline:none;background:#f9fafb}
-  input:focus,select:focus{border-color:#2563eb;background:#fff;box-shadow:0 0 0 4px rgba(37,99,235,.12)}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .btn{width:100%;padding:15px;margin-top:22px;background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(11,42,91,.25)}
-  .note{text-align:center;font-size:12px;color:#9ca3af;margin-top:13px}
+  .card{background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(11,42,91,.14);padding:0 0 28px;border:1px solid #eef2f7;overflow:hidden}
+
+  /* === NEW BEAUTIFUL SEARCH BOX === */
+  .search-box{background:linear-gradient(180deg,#f0f6ff,#ffffff);padding:26px 28px 8px;position:relative}
+  .search-box:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#2563eb,#f59e0b,#8b5cf6,#10b981)}
+  .search-icon-top{width:52px;height:52px;background:linear-gradient(135deg,#0b2a5b,#2563eb);color:#fff;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 10px;box-shadow:0 10px 20px rgba(37,99,235,.3)}
+  .search-box h2{text-align:center;font-size:23px;color:#0b2a5b;font-weight:800}
+  .search-box p.desc{text-align:center;color:#6b7280;font-size:13px;margin:6px 0 22px;line-height:1.5}
+  .field-label{font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px;margin-top:16px;color:#1e3a5f}
+  .field-label span.icon{width:26px;height:26px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;color:#fff;flex-shrink:0}
+  .icon-blue{background:linear-gradient(135deg,#2563eb,#1e40af)}
+  .icon-orange{background:linear-gradient(135deg,#f59e0b,#ea580c)}
+  .icon-purple{background:linear-gradient(135deg,#8b5cf6,#6d28d9)}
+  .input-wrap{position:relative;margin-top:7px}
+  .input-wrap input,.input-wrap select{width:100%;padding:14px 14px 14px 14px;border:1.8px solid #e2e8f0;border-radius:13px;font-size:15px;outline:none;background:#fff;transition:.2s;color:#1f2937;font-weight:500}
+  .input-wrap input:focus,.input-wrap select:focus{border-color:#2563eb;box-shadow:0 0 0 4px rgba(37,99,235,.13);transform:translateY(-1px)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .btn{width:100%;padding:16px;margin-top:24px;background:linear-gradient(135deg,#0b2a5b,#2563eb,#8b5cf6);background-size:200% 200%;color:#fff;border:none;border-radius:13px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 12px 28px rgba(37,99,235,.35);letter-spacing:.3px}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(37,99,235,.4)}
+  .note{text-align:center;font-size:12px;color:#9ca3af;margin-top:14px;background:#fff7ed;border:1px solid #ffedd5;padding:10px;border-radius:10px}
+  .trust-row{display:flex;justify-content:center;gap:14px;margin-top:14px;font-size:11px;color:#6b7280;font-weight:600}
+  .trust-row span{background:#f1f5f9;padding:6px 10px;border-radius:100px}
 
   /* RESULT */
-  #result{display:none;margin-top:22px}
+  #result{display:none;margin-top:22px;padding:0 28px}
   .result-head{background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;padding:18px;border-radius:14px 14px 0 0;text-align:center}
   .result-head h3{font-size:18px}
   .result-head p{font-size:13px;opacity:.9;margin-top:3px}
-
-  /* === NEW FILL COLOR STUDENT INFO === */
   .student-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:16px;background:#fff;border:1px solid #eef2f7;border-top:none;border-radius:0 0 14px 14px}
   .info-box{border-radius:14px;padding:14px 8px;text-align:center;color:#fff;box-shadow:0 8px 18px rgba(0,0,0,.12)}
   .info-box small{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.9;font-weight:600}
@@ -44,7 +55,6 @@
   .info-box.name{background:linear-gradient(135deg,#2563eb,#1e40af)}
   .info-box.roll{background:linear-gradient(135deg,#f59e0b,#ea580c)}
   .info-box.class{background:linear-gradient(135deg,#8b5cf6,#6d28d9)}
-
   .graph-box{background:#fff;border:1px solid #eef2f7;border-radius:16px;padding:20px;margin-top:18px}
   .graph-box h4{text-align:center;color:#0b2a5b;font-size:17px;margin-bottom:4px}
   .graph-box p.sub-t{text-align:center;color:#6b7280;font-size:12px;margin-bottom:18px}
@@ -61,7 +71,6 @@
   .ring-inner small{font-size:10px;color:#6b7280}
   .ring-text{font-size:13px;color:#475569;line-height:1.5}
   .ring-text b{color:#0b2a5b}
-
   .summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:18px}
   .sum{border-radius:16px;padding:16px 10px;text-align:center;color:#fff;box-shadow:0 10px 22px rgba(0,0,0,.12)}
   .sum small{font-size:12px;opacity:.9;display:block;letter-spacing:.4px}
@@ -75,7 +84,7 @@
   .print-btn{width:100%;padding:13px;margin-top:14px;background:#fff;border:1.5px solid #0b2a5b;color:#0b2a5b;border-radius:12px;font-weight:700;cursor:pointer}
   .error{background:#fee2e2;color:#991b1b;padding:16px;border-radius:12px;text-align:center}
   footer{text-align:center;padding:22px 10px;color:#6b7280;font-size:12px;line-height:1.6}
-  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.card{padding:22px 18px}.ring-wrap{flex-direction:column;text-align:center}}
+  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.search-box{padding:22px 18px 8px}#result{padding:0 18px}.ring-wrap{flex-direction:column;text-align:center}}
   @media print{body{background:#fff}header,.hero,.card>.search-box,footer,.print-btn{display:none!important}.container{margin:0;max-width:100%}.card{box-shadow:none;border:none}}
 </style>
 </head>
@@ -84,11 +93,20 @@
 <header><div class="header-in"><div class="logo">SM</div><div><div class="school-name">SINGHAM MEMORIAL SR.SEC. SCHOOL <br><span>HANSI, HARYANA</span></div><div class="sub">Learn • Grow • Achieve | Excellence in Education</div></div></div></header>
 <div class="hero"><h1>Online Result Portal</h1><p>Enter the details below to see your result.</p><div class="badge">✦ RESULT 2026-27 LIVE ✦</div></div>
 <div class="container"><div class="card"><div class="search-box">
-<h2>🔍 Result Search</h2><p class="desc">Write your class, roll number and name exactly as per the admit card.</p>
-<label>Select Class *</label>
-<select id="classInput"><option value="">-- Class Select --</option><option>1st</option><option>2nd</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option><option>11th</option><option>12th</option></select>
-<div class="row"><div><label>Roll No. *</label><input type="text" id="rollInput" placeholder="Ex: 12"></div><div><label>Student Name *</label><input type="text" id="nameInput" placeholder="Ex: Aarav"></div></div>
-<button class="btn" onclick="checkResult()">View Result →</button><p class="note">⚠️ The result will be displayed only if all three details are correct.</p>
+<div class="search-icon-top">🔍</div>
+<h2>Result Search</h2><p class="desc">Write your class, roll number and name exactly as per the admit card.</p>
+
+<label class="field-label"><span class="icon icon-blue">🎓</span> Select Class *</label>
+<div class="input-wrap"><select id="classInput"><option value="">-- Class Select --</option><option>1st</option><option>2nd</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option><option>11th</option><option>12th</option></select></div>
+
+<div class="row">
+<div><label class="field-label"><span class="icon icon-orange">🎫</span> Roll No. *</label><div class="input-wrap"><input type="text" id="rollInput" placeholder="Ex: 12"></div></div>
+<div><label class="field-label"><span class="icon icon-purple">👤</span> Student Name *</label><div class="input-wrap"><input type="text" id="nameInput" placeholder="Ex: Aarav"></div></div>
+</div>
+
+<button class="btn" onclick="checkResult()">View Result →</button>
+<p class="note">⚠️ The result will be displayed only if all three details are correct.</p>
+<div class="trust-row"><span>✅ 100% Secure</span><span>⚡ Instant Result</span><span>🎓 Official Portal</span></div>
 </div><div id="result"></div></div><footer>© 2026-27 Singham Memorial Sr.Sec. School Umra, Hansi. All Rights Reserved.<br>For any issue, contact School Office.</footer></div>
 <script>
 const SHEET_LINK = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRv25id1Kf-BvBJWwQ-GN_LxcVf47dXKqO_o9Kbo5agcFYfxhe7aQTri1gzB8KqPIzTBREoq4rdLmua/pub?gid=0&single=true&output=csv";
