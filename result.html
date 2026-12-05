@@ -152,14 +152,14 @@ async function checkResult(){
       <div class="info-box roll"><small>🎫 Roll No.</small><b>${found[0]}</b></div>
       <div class="info-box class"><small>🎓 Class</small><b>${found[2]}</b></div>
     </div>`;
-    html += `<div class="graph-box"><h4>📊 Subject Performance Graph</h4><p class="sub-t">Har subject me kitne marks aaye - Graph me dekho</p>`;
+    html += `<div class="graph-box"><h4>📊 Subject Performance </h4><p class="sub-t">How many marks did you get in each subject - see the graph</p>`;
     subjects.forEach((s,idx)=>{
       let color = s.marks < 33 ? "#ef4444" : colors[idx % colors.length];
       let width = Math.min(s.marks,100);
       html += `<div class="bar-row"><div class="bar-top"><span>${s.name}</span><span>${s.marks} / 100</span></div><div class="bar-bg"><div class="bar-fill" style="width:${width}%;background:${color}"></div></div></div>`;
     });
     let ringColor = perc >= 60 ? "#10b981" : perc >= 33 ? "#f59e0b" : "#ef4444";
-    let ringMsg = perc >= 90 ? "Excellent! Topper Performance 🌟" : perc >= 70 ? "Very Good! Keep it up 👍" : perc >= 50 ? "Good! Thodi mehnat aur karo 💪" : "Mehnat ki jarurat hai, haar mat mano ❤️";
+    let ringMsg = perc >= 90 ? "Excellent! Topper Performance 🌟" : perc >= 70 ? "Very Good! Keep it up 👍" : perc >= 50 ? "Good! Do a little more work 💪" : "It takes hard work, don't give up ....";
     html += `<div class="ring-wrap"><div class="ring" style="background: conic-gradient(${ringColor} ${perc}%, #e5e7eb ${perc}%);"><div class="ring-inner"><b>${perc}%</b><small>Overall</small></div></div><div class="ring-text"><b>Overall Performance</b><br>${ringMsg}<br><span style="font-size:12px;color:#94a3b8">Total: ${total} / ${max} • Grade: ${grade}</span></div></div></div>`;
     html += `
     <div class="summary">
