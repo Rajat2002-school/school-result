@@ -3,72 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Singham memorial sr.sec. school. Umra Hansi| Result Portal 2026-27</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Singham Memorial Sr.Sec. School Umra Hansi | Result Portal 2026-27</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-  body{background:#eef1f7;color:#1f2937}
+  body{background:#eef2f7;color:#1f2937;min-height:100vh}
+  /* TOPBAR */
+  .topbar{background:#071e3f;color:#fbbf24;padding:9px 10px;text-align:center;font-size:12px;letter-spacing:1.2px;font-weight:600;text-transform:uppercase}
   /* HEADER */
-  .topbar{background:#0b2a5b;color:#fff;padding:8px 0;text-align:center;font-size:13px;letter-spacing:.5px}
-  header{background:#fff;box-shadow:0 2px 15px rgba(0,0,0,.08);position:sticky;top:0;z-index:10}
-  .header-in{max-width:900px;margin:auto;display:flex;align-items:center;gap:14px;padding:14px 15px}
-  .logo{width:62px;height:62px;background:#0b2a5b;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;border:3px solid #f59e0b;flex-shrink:0}
-  .school-name{font-size:22px;font-weight:800;color:#0b2a5b;line-height:1.1}
-  .school-name span{color:#d97706;font-size:15px;font-weight:600}
-  .sub{font-size:12px;color:#6b7280;margin-top:2px}
+  header{background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(0,0,0,.06);position:sticky;top:0;z-index:10}
+  .header-in{max-width:920px;margin:auto;display:flex;align-items:center;gap:15px;padding:13px 16px}
+  .logo{width:64px;height:64px;background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;border:3px solid #f59e0b;flex-shrink:0;box-shadow:0 8px 20px rgba(11,42,91,.25)}
+  .school-name{font-family:'Playfair Display',serif;font-size:23px;font-weight:800;color:#0b2a5b;line-height:1.05;letter-spacing:.2px}
+  .school-name span{color:#d97706;font-size:14px;font-weight:700;font-family:'Poppins',sans-serif;letter-spacing:1px}
+  .sub{font-size:12px;color:#6b7280;margin-top:3px}
   /* HERO */
-  .hero{background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;padding:28px 15px 60px;text-align:center}
-  .hero h1{font-size:28px}
-  .hero p{opacity:.85;margin-top:6px;font-size:14px}
-  .badge{display:inline-block;background:#f59e0b;color:#111;padding:5px 14px;border-radius:20px;font-size:12px;font-weight:700;margin-top:12px}
+  .hero{background:linear-gradient(135deg,#071e3f 0%,#0b2a5b 45%,#1d4ed8 100%);color:#fff;padding:36px 15px 70px;text-align:center;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;width:320px;height:320px;background:rgba(245,158,11,.18);border-radius:50%;top:-120px;right:-80px;filter:blur(10px)}
+  .hero:after{content:"";position:absolute;width:220px;height:220px;background:rgba(255,255,255,.08);border-radius:50%;bottom:-80px;left:-60px}
+  .hero h1{font-size:32px;font-weight:800;position:relative;z-index:1;letter-spacing:-.5px}
+  .hero p{opacity:.85;margin-top:8px;font-size:14px;position:relative;z-index:1}
+  .badge{display:inline-block;background:#f59e0b;color:#111;padding:7px 18px;border-radius:100px;font-size:12px;font-weight:800;margin-top:16px;position:relative;z-index:1;box-shadow:0 8px 20px rgba(245,158,11,.4);letter-spacing:.5px}
   /* CARD */
-  .container{max-width:700px;margin:-35px auto 20px;padding:0 15px}
-  .card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:24px}
-  .card h2{text-align:center;font-size:20px;color:#0b2a5b}
-  .card p.desc{text-align:center;color:#6b7280;font-size:13px;margin:5px 0 18px}
-  label{font-size:13px;font-weight:600;display:block;margin-top:14px}
-  input,select{width:100%;padding:13px 14px;margin-top:6px;border:1.5px solid #d1d5db;border-radius:10px;font-size:15px;outline:none;background:#f9fafb}
-  input:focus,select:focus{border-color:#2563eb;background:#fff}
+  .container{max-width:720px;margin:-38px auto 20px;padding:0 15px;position:relative;z-index:2}
+  .card{background:#fff;border-radius:22px;box-shadow:0 20px 50px rgba(11,42,91,.14);padding:28px;border:1px solid #eef2f7}
+  .card h2{text-align:center;font-size:22px;color:#0b2a5b}
+  .card p.desc{text-align:center;color:#6b7280;font-size:13px;margin:6px 0 20px;line-height:1.5}
+  label{font-size:13px;font-weight:600;display:block;margin-top:16px;color:#374151}
+  input,select{width:100%;padding:14px 14px;margin-top:7px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:15px;outline:none;background:#f9fafb;transition:.2s}
+  input:focus,select:focus{border-color:#2563eb;background:#fff;box-shadow:0 0 0 4px rgba(37,99,235,.12)}
   .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .btn{width:100%;padding:14px;margin-top:20px;background:#0b2a5b;color:#fff;border:none;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer}
-  .btn:hover{background:#1e40af}
-  .note{text-align:center;font-size:12px;color:#9ca3af;margin-top:12px}
+  .btn{width:100%;padding:15px;margin-top:22px;background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(11,42,91,.25);transition:.2s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(11,42,91,.3)}
+  .note{text-align:center;font-size:12px;color:#9ca3af;margin-top:13px}
   /* RESULT */
   #result{display:none;margin-top:22px}
-  .result-head{background:#0b2a5b;color:#fff;padding:16px;border-radius:12px 12px 0 0;text-align:center}
+  .result-head{background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;padding:18px;border-radius:14px 14px 0 0;text-align:center}
   .result-head h3{font-size:18px}
-  .result-head p{font-size:13px;opacity:.9}
-  .student-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;background:#f8fafc;padding:14px;border:1px solid #e5e7eb;border-top:none;text-align:center}
-  .student-info small{color:#6b7280;display:block;font-size:11px}
-  .student-info b{font-size:15px}
+  .result-head p{font-size:13px;opacity:.9;margin-top:3px}
+  .student-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;background:#f8fafc;padding:16px;border:1px solid #e5e7eb;border-top:none;text-align:center}
+  .student-info small{color:#6b7280;display:block;font-size:11px;letter-spacing:.5px;text-transform:uppercase}
+  .student-info b{font-size:15px;color:#0b2a5b}
   table{width:100%;border-collapse:collapse}
-  th,td{padding:12px 10px;border-bottom:1px solid #e5e7eb;text-align:left;font-size:14px}
-  th{background:#f1f5f9}
-  td:last-child{text-align:right;font-weight:600}
-  .summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}
-  .sum{background:#f8fafc;border:1px solid #e5e7eb;border-radius:10px;padding:12px;text-align:center}
-  .sum small{color:#6b7280}
-  .sum b{font-size:18px;display:block}
-  .pass-box{text-align:center;margin-top:14px;padding:12px;border-radius:10px;font-weight:700}
-  .pass-box.pass{background:#dcfce7;color:#166534}
-  .pass-box.fail{background:#fee2e2;color:#991b1b}
-  .print-btn{width:100%;padding:12px;margin-top:14px;background:#fff;border:1.5px solid #0b2a5b;color:#0b2a5b;border-radius:10px;font-weight:700;cursor:pointer}
-  .error{background:#fee2e2;color:#991b1b;padding:14px;border-radius:10px;text-align:center}
-  footer{text-align:center;padding:20px;color:#6b7280;font-size:12px}
-  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:18px}.hero h1{font-size:22px}}
-  @media print{body{background:#fff}header,.hero,.card>.search-box,footer,.print-btn{display:none!important}.container{margin:0;max-width:100%}.card{box-shadow:none}}
+  th,td{padding:13px 12px;border-bottom:1px solid #eef2f7;text-align:left;font-size:14px}
+  th{background:#f1f5f9;color:#0b2a5b}
+  td:last-child{text-align:right;font-weight:700;color:#0b2a5b}
+  .summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px}
+  .sum{background:#f8fafc;border:1px solid #e5e7eb;border-radius:12px;padding:13px;text-align:center}
+  .sum small{color:#6b7280;font-size:12px}
+  .sum b{font-size:19px;display:block;color:#0b2a5b;margin-top:2px}
+  .pass-box{text-align:center;margin-top:14px;padding:13px;border-radius:12px;font-weight:700}
+  .pass-box.pass{background:#dcfce7;color:#166534;border:1px solid #bbf7d0}
+  .pass-box.fail{background:#fee2e2;color:#991b1b;border:1px solid #fecaca}
+  .print-btn{width:100%;padding:13px;margin-top:14px;background:#fff;border:1.5px solid #0b2a5b;color:#0b2a5b;border-radius:12px;font-weight:700;cursor:pointer}
+  .error{background:#fee2e2;color:#991b1b;padding:16px;border-radius:12px;text-align:center}
+  footer{text-align:center;padding:22px 10px;color:#6b7280;font-size:12px;line-height:1.6}
+  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.card{padding:22px 18px}}
+  @media print{body{background:#fff}header,.hero,.card>.search-box,footer,.print-btn{display:none!important}.container{margin:0;max-width:100%}.card{box-shadow:none;border:none}}
 </style>
 </head>
 <body>
 
-<div class="topbar">SINGHAM MEMORIAL SR.SEC. SCHOOL UMRA, HANSI • SESSION 2026-27 • OFFICIAL RESULT PORTAL</div>
+<div class="topbar">Singham Memorial Sr.Sec. School Umra, Hansi • Session 2026-27 • Official Result Portal</div>
 
 <header>
   <div class="header-in">
     <div class="logo">SM</div>
     <div>
       <div class="school-name">SINGHAM MEMORIAL SR.SEC. SCHOOL <br><span>HANSI, HARYANA</span></div>
-      <div class="sub">Learn • Grow • Achieve | Affiliated - Excellence in Education</div>
+      <div class="sub">Learn • Grow • Achieve | Excellence in Education</div>
     </div>
   </div>
 </header>
