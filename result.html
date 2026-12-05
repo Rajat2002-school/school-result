@@ -35,11 +35,16 @@
   .result-head{background:linear-gradient(135deg,#0b2a5b,#1e40af);color:#fff;padding:18px;border-radius:14px 14px 0 0;text-align:center}
   .result-head h3{font-size:18px}
   .result-head p{font-size:13px;opacity:.9;margin-top:3px}
-  .student-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;background:#f8fafc;padding:16px;border:1px solid #e5e7eb;border-top:none;text-align:center}
-  .student-info small{color:#6b7280;display:block;font-size:11px;letter-spacing:.5px;text-transform:uppercase}
-  .student-info b{font-size:15px;color:#0b2a5b}
 
-  /* === SIRF GRAPH === */
+  /* === NEW FILL COLOR STUDENT INFO === */
+  .student-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:16px;background:#fff;border:1px solid #eef2f7;border-top:none;border-radius:0 0 14px 14px}
+  .info-box{border-radius:14px;padding:14px 8px;text-align:center;color:#fff;box-shadow:0 8px 18px rgba(0,0,0,.12)}
+  .info-box small{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.9;font-weight:600}
+  .info-box b{font-size:17px;display:block;margin-top:4px;line-height:1.2;text-transform:capitalize}
+  .info-box.name{background:linear-gradient(135deg,#2563eb,#1e40af)}
+  .info-box.roll{background:linear-gradient(135deg,#f59e0b,#ea580c)}
+  .info-box.class{background:linear-gradient(135deg,#8b5cf6,#6d28d9)}
+
   .graph-box{background:#fff;border:1px solid #eef2f7;border-radius:16px;padding:20px;margin-top:18px}
   .graph-box h4{text-align:center;color:#0b2a5b;font-size:17px;margin-bottom:4px}
   .graph-box p.sub-t{text-align:center;color:#6b7280;font-size:12px;margin-bottom:18px}
@@ -57,7 +62,6 @@
   .ring-text{font-size:13px;color:#475569;line-height:1.5}
   .ring-text b{color:#0b2a5b}
 
-  /* === NEW COLOURFUL SUMMARY BOXES === */
   .summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:18px}
   .sum{border-radius:16px;padding:16px 10px;text-align:center;color:#fff;box-shadow:0 10px 22px rgba(0,0,0,.12)}
   .sum small{font-size:12px;opacity:.9;display:block;letter-spacing:.4px}
@@ -65,23 +69,20 @@
   .sum.total{background:linear-gradient(135deg,#2563eb,#1e40af)}
   .sum.perc{background:linear-gradient(135deg,#f59e0b,#ea580c)}
   .sum.grade{background:linear-gradient(135deg,#8b5cf6,#6d28d9)}
-
   .pass-box{text-align:center;margin-top:14px;padding:14px;border-radius:12px;font-weight:700}
   .pass-box.pass{background:#dcfce7;color:#166534;border:1px solid #bbf7d0}
   .pass-box.fail{background:#fee2e2;color:#991b1b;border:1px solid #fecaca}
   .print-btn{width:100%;padding:13px;margin-top:14px;background:#fff;border:1.5px solid #0b2a5b;color:#0b2a5b;border-radius:12px;font-weight:700;cursor:pointer}
   .error{background:#fee2e2;color:#991b1b;padding:16px;border-radius:12px;text-align:center}
   footer{text-align:center;padding:22px 10px;color:#6b7280;font-size:12px;line-height:1.6}
-  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.card{padding:22px 18px}.ring-wrap{flex-direction:column;text-align:center}.sum b{font-size:22px}}
+  @media(max-width:600px){.row,.student-info,.summary{grid-template-columns:1fr}.school-name{font-size:19px}.hero h1{font-size:24px}.card{padding:22px 18px}.ring-wrap{flex-direction:column;text-align:center}}
   @media print{body{background:#fff}header,.hero,.card>.search-box,footer,.print-btn{display:none!important}.container{margin:0;max-width:100%}.card{box-shadow:none;border:none}}
 </style>
 </head>
 <body>
-
 <div class="topbar">Singham Memorial Sr.Sec. School Umra, Hansi • Session 2026-27 • Official Result Portal</div>
 <header><div class="header-in"><div class="logo">SM</div><div><div class="school-name">SINGHAM MEMORIAL SR.SEC. SCHOOL <br><span>HANSI, HARYANA</span></div><div class="sub">Learn • Grow • Achieve | Excellence in Education</div></div></div></header>
 <div class="hero"><h1>Online Result Portal</h1><p>Enter the details below to see your result.</p><div class="badge">✦ RESULT 2026-27 LIVE ✦</div></div>
-
 <div class="container"><div class="card"><div class="search-box">
 <h2>🔍 Result Search</h2><p class="desc">Write your class, roll number and name exactly as per the admit card.</p>
 <label>Select Class *</label>
@@ -89,7 +90,6 @@
 <div class="row"><div><label>Roll No. *</label><input type="text" id="rollInput" placeholder="Ex: 12"></div><div><label>Student Name *</label><input type="text" id="nameInput" placeholder="Ex: Aarav"></div></div>
 <button class="btn" onclick="checkResult()">View Result →</button><p class="note">⚠️ The result will be displayed only if all three details are correct.</p>
 </div><div id="result"></div></div><footer>© 2026-27 Singham Memorial Sr.Sec. School Umra, Hansi. All Rights Reserved.<br>For any issue, contact School Office.</footer></div>
-
 <script>
 const SHEET_LINK = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRv25id1Kf-BvBJWwQ-GN_LxcVf47dXKqO_o9Kbo5agcFYfxhe7aQTri1gzB8KqPIzTBREoq4rdLmua/pub?gid=0&single=true&output=csv";
 async function checkResult(){
@@ -127,12 +127,13 @@ async function checkResult(){
     let max = count*100;
     let perc = count ? (total/max*100).toFixed(2) : 0;
     let grade = perc>=90?"A+":perc>=80?"A":perc>=70?"B+":perc>=60?"B":perc>=50?"C":perc>=33?"D":"F";
-
     let colors = ["#2563eb","#f59e0b","#10b981","#8b5cf6","#ec4899","#06b6d4","#f97316","#14b8a6"];
     let html = `<div class="result-head"><h3>📋 MARKSHEET - SESSION 2026-27</h3><p>Singham Memorial Sr.Sec. School Umra, Hansi</p></div>
-    <div class="student-info"><div><small>STUDENT NAME</small><b>${found[1]}</b></div><div><small>ROLL NO.</small><b>${found[0]}</b></div><div><small>CLASS</small><b>${found[2]}</b></div></div>`;
-
-    // SIRF GRAPH - TABLE HATA DIYA
+    <div class="student-info">
+      <div class="info-box name"><small>👤 Student Name</small><b>${found[1]}</b></div>
+      <div class="info-box roll"><small>🎫 Roll No.</small><b>${found[0]}</b></div>
+      <div class="info-box class"><small>🎓 Class</small><b>${found[2]}</b></div>
+    </div>`;
     html += `<div class="graph-box"><h4>📊 Subject Performance Graph</h4><p class="sub-t">Har subject me kitne marks aaye - Graph me dekho</p>`;
     subjects.forEach((s,idx)=>{
       let color = s.marks < 33 ? "#ef4444" : colors[idx % colors.length];
@@ -142,8 +143,6 @@ async function checkResult(){
     let ringColor = perc >= 60 ? "#10b981" : perc >= 33 ? "#f59e0b" : "#ef4444";
     let ringMsg = perc >= 90 ? "Excellent! Topper Performance 🌟" : perc >= 70 ? "Very Good! Keep it up 👍" : perc >= 50 ? "Good! Thodi mehnat aur karo 💪" : "Mehnat ki jarurat hai, haar mat mano ❤️";
     html += `<div class="ring-wrap"><div class="ring" style="background: conic-gradient(${ringColor} ${perc}%, #e5e7eb ${perc}%);"><div class="ring-inner"><b>${perc}%</b><small>Overall</small></div></div><div class="ring-text"><b>Overall Performance</b><br>${ringMsg}<br><span style="font-size:12px;color:#94a3b8">Total: ${total} / ${max} • Grade: ${grade}</span></div></div></div>`;
-
-    // COLOURFUL BOXES
     html += `
     <div class="summary">
       <div class="sum total"><small>Total Marks</small><b>${total} / ${max}</b></div>
